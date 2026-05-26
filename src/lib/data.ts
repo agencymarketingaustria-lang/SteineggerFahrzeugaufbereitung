@@ -28,8 +28,7 @@ export const interiorPackages: ServicePackage[] = [
     name: 'Bronze',
     description: 'Grundlegende Trockenreinigung, Cockpitpflege und Scheibenreinigung für den perfekten Alltag.',
     features: [
-      'Fensterreinigung innen inkl. Spiegel',
-      'Saugen aller Sitze, Böden, Kofferraum & Verkleidungen',
+      'Saugen aller Sitze, Böden & Verkleidungen',
       'Reinigung Armaturen, Mittelkonsole & Türverkleidungen',
       'Ausblasen der Ritzen mittels Tornado-Druckluft',
     ],
@@ -47,6 +46,7 @@ export const interiorPackages: ServicePackage[] = [
     description: 'Tiefenreinigung inklusive Polster-Sprühextraktion und Fleckenbehandlung für ein neuwertiges Gefühl.',
     features: [
       'Alles aus Bronze',
+      'Fensterreinigung innen inkl. Spiegel',
       '2-Stufen Fußmattenreinigung (Sprühextraktion)',
       'Fleckenbehandlung',
       'Sitz-Reinigung mittels Sprühextraktionsgerät',
