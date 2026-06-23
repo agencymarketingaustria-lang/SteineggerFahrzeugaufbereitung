@@ -222,12 +222,6 @@ export const einzelleistungen: Einzelleistung[] = [
     prices: { klein: '14,99 €', kombi: '19,99 €', suv: '24,99 €' },
   },
   {
-    name: 'Hol- & Bring-Service',
-    basePrice: 'kostenlos',
-    note: 'bis 5 km',
-    allPrice: 'ab 6 km: 0,75 €/km',
-  },
-  {
     name: 'Klimadesinfektion',
     basePrice: 'ab 34,99 €',
     note: 'pro Ausführung',
@@ -271,10 +265,6 @@ export const faqs: FAQ[] = [
   {
     question: 'Muss ich den Termin vorab buchen?',
     answer: 'Ja, um jedem Fahrzeug die nötige Aufmerksamkeit schenken zu können, arbeiten wir ausschließlich nach Terminvereinbarung.',
-  },
-  {
-    question: 'Bieten Sie einen Hol- und Bringservice an?',
-    answer: 'Im Umkreis von 5 km bieten wir einen kostenlosen Hol- und Bringservice an. Ab 6 km berechnen wir 0,75 €/km — so bleibt der Service für dich unkompliziert und transparent.',
   },
 ];
 

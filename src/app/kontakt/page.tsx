@@ -9,13 +9,13 @@ import { generateContactPointSchema, generateBreadcrumbSchema } from '@/lib/stru
 
 export const metadata: Metadata = {
   title: 'Kontakt & Anfahrt ▸ Fahrzeugaufbereitung Grafing',
-  description: 'Jetzt Termin vereinbaren bei STEINEGGER in Nettelkofen bei Grafing ✆ Telefon, WhatsApp & E-Mail ► Kostenlose Beratung ► Hol- & Bringservice bis 5 km gratis!',
+  description: 'Jetzt Termin vereinbaren bei STEINEGGER in Nettelkofen bei Grafing ✆ Telefon, WhatsApp & E-Mail ► Kostenlose Beratung',
   alternates: {
     canonical: 'https://steinegger-fahrzeugaufbereitung.de/kontakt',
   },
   openGraph: {
     title: 'Kontakt & Anfahrt ▸ Fahrzeugaufbereitung Grafing | STEINEGGER',
-    description: 'Jetzt Termin vereinbaren — kostenlose Beratung per Telefon, WhatsApp oder E-Mail. Hol- & Bringservice bis 5 km gratis!',
+    description: 'Jetzt Termin vereinbaren — kostenlose Beratung per Telefon, WhatsApp oder E-Mail.',
   },
 };
 
