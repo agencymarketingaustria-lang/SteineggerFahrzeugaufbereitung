@@ -140,12 +140,6 @@ export const bundles: Bundle[] = [
     features: ['Gold Innenreinigung', 'Silber Außenaufbereitung', 'Felgenreinigung'],
   },
   {
-    name: 'Premium Komplett',
-    description: 'Gold Innen + Gold Außen — das komplette Programm für höchste Ansprüche.',
-    price: 'ab 340 €',
-    features: ['Gold Innen + Außen', 'Motorwäsche'],
-  },
-  {
     name: 'Familien-Spezial',
     description: 'Silber Innen + Tierhaarentfernung + Klimadesinfektion. Ideal für Familien.',
     price: 'ab 210 €',

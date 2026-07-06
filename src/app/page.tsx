@@ -255,7 +255,7 @@ export default function Home() {
               </div>
             </ScrollReveal>
 
-            {/* Premium Komplett — High-End */}
+            {/* Drittes Paket */}
             <ScrollReveal delay={0.25}>
               <div className="bundle-glass" style={{ height: '100%' }}>
                 <h4 className="bundle-glass__title" style={{ fontFamily: 'var(--font-headline)' }}>{bundles[2].name}</h4>
