@@ -41,10 +41,10 @@ export default function Footer() {
               </a>
             </li>
             <li style={{ marginTop: 'var(--space-2)', fontSize: 'var(--text-sm)', opacity: 0.6 }}>
-              Telefonisch erreichbar: {SITE.phoneHours}
+              Erreichbar: {SITE.openingHours.hours}
             </li>
-            <li style={{ fontSize: 'var(--text-sm)', opacity: 0.6 }}>
-              {SITE.openingHours.label}
+            <li className="footer__appointment">
+              {SITE.appointment.short}. Bitte nicht unangekündigt vorbeikommen.
             </li>
           </ul>
         </div>

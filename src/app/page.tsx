@@ -4,6 +4,7 @@ import ScrollReveal from '@/components/ui/ScrollReveal';
 import AnimatedCounter from '@/components/ui/AnimatedCounter';
 import GoogleMap from '@/components/GoogleMap';
 import Icon from '@/components/ui/Icon';
+import AppointmentNotice from '@/components/ui/AppointmentNotice';
 import { trustMetrics, interiorPackages, exteriorPackages, bundles, testimonials, faqs, processSteps, SITE } from '@/lib/data';
 import { generateLocalBusinessSchema, generateReviewSchema, generateFAQSchema, generatePersonSchema, generateWebSiteSchema, generateBreadcrumbSchema } from '@/lib/structured-data';
 
@@ -64,6 +65,12 @@ export default function Home() {
               <Link href="/kontakt" className="btn btn--primary">Termin anfragen</Link>
               <Link href="/ueber-uns" className="btn btn--secondary">Unsere Expertise</Link>
             </div>
+          </ScrollReveal>
+          <ScrollReveal delay={0.4}>
+            <p className="hero__appointment">
+              <Icon name="calendar_today" />
+              {SITE.appointment.short}: bitte nicht unangekündigt vorbeikommen.
+            </p>
           </ScrollReveal>
         </div>
       </section>
@@ -438,6 +445,11 @@ export default function Home() {
                 <Icon name="mail" />
                 Kontakt aufnehmen
               </Link>
+            </div>
+          </ScrollReveal>
+          <ScrollReveal delay={0.3}>
+            <div style={{ marginTop: 'var(--space-12)', textAlign: 'left' }}>
+              <AppointmentNotice showCta={false} />
             </div>
           </ScrollReveal>
           <ScrollReveal delay={0.3}>

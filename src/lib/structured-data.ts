@@ -27,8 +27,10 @@ export function generateLocalBusinessSchema() {
     openingHoursSpecification: [
       {
         '@type': 'OpeningHoursSpecification',
-        dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'],
-        description: 'Termin nach Vereinbarung',
+        dayOfWeek: SITE.openingHours.days,
+        opens: SITE.openingHours.opens,
+        closes: SITE.openingHours.closes,
+        description: SITE.appointment.short,
       },
     ],
     areaServed: {

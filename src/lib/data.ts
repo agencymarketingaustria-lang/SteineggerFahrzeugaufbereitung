@@ -8,9 +8,17 @@ export const SITE = {
   whatsapp: '4915203053368',
   email: 'steinegger.fahrzeugaufbereitung@gmx.de',
   url: 'https://steinegger-fahrzeugaufbereitung.de',
-  phoneHours: 'Mo–Fr: 08:00–16:00 Uhr',
+  phoneHours: 'Mo–Fr: 08:00–17:00 Uhr',
   openingHours: {
-    label: 'Termin nach Vereinbarung',
+    label: 'Nur nach Terminvereinbarung',
+    hours: 'Mo–Fr: 08:00–17:00 Uhr',
+    days: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'],
+    opens: '08:00',
+    closes: '17:00',
+  },
+  appointment: {
+    short: 'Termine ausschließlich nach Vereinbarung',
+    walkIn: 'Bitte nicht unangekündigt vorbeikommen — vereinbare vorab kurz einen Termin per Telefon, WhatsApp oder e-mail.',
   },
   geo: { lat: 48.051087, lng: 11.942217 },
 } as const;
@@ -258,7 +266,7 @@ export const faqs: FAQ[] = [
   },
   {
     question: 'Muss ich den Termin vorab buchen?',
-    answer: 'Ja, um jedem Fahrzeug die nötige Aufmerksamkeit schenken zu können, arbeiten wir ausschließlich nach Terminvereinbarung.',
+    answer: 'Ja, unbedingt. Um jedem Fahrzeug die nötige Aufmerksamkeit schenken zu können, arbeiten wir ausschließlich nach vorheriger Terminvereinbarung. Bitte komm nicht unangekündigt vorbei — eine kurze Nachricht per WhatsApp, Telefon oder e-mail genügt.',
   },
 ];
 

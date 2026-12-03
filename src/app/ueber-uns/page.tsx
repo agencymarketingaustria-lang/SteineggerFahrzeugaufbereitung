@@ -5,6 +5,7 @@ import GlassCard from '@/components/ui/GlassCard';
 import MagneticButton from '@/components/ui/MagneticButton';
 import GoogleMap from '@/components/GoogleMap';
 import Icon from '@/components/ui/Icon';
+import AppointmentNotice from '@/components/ui/AppointmentNotice';
 import { aboutValues, SITE } from '@/lib/data';
 import { generateBreadcrumbSchema } from '@/lib/structured-data';
 import type { IconName } from '@/components/ui/Icon';
@@ -136,9 +137,12 @@ export default function UeberUnsPage() {
               </div>
               <div style={{ display: 'flex', alignItems: 'center', gap: 'var(--space-3)' }}>
                 <Icon name="schedule" />
-                <span style={{ fontSize: 'var(--text-sm)' }}>{SITE.openingHours.label}</span>
+                <span style={{ fontSize: 'var(--text-sm)' }}>{SITE.openingHours.hours} · {SITE.openingHours.label}</span>
               </div>
             </div>
+          </ScrollReveal>
+          <ScrollReveal>
+            <AppointmentNotice />
           </ScrollReveal>
           <ScrollReveal>
             <GoogleMap />

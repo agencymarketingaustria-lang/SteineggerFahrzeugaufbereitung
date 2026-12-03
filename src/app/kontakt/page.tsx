@@ -4,6 +4,7 @@ import ScrollReveal from '@/components/ui/ScrollReveal';
 import MagneticButton from '@/components/ui/MagneticButton';
 import GoogleMap from '@/components/GoogleMap';
 import Icon from '@/components/ui/Icon';
+import AppointmentNotice from '@/components/ui/AppointmentNotice';
 import { SITE } from '@/lib/data';
 import { generateContactPointSchema, generateBreadcrumbSchema } from '@/lib/structured-data';
 
@@ -106,25 +107,28 @@ export default function KontaktPage() {
         </div>
       </section>
 
-      {/* ═══ ÖFFNUNGSZEITEN ═══ */}
+      {/* ═══ ERREICHBARKEIT & TERMINE ═══ */}
       <section className="section section--alt">
         <div className="container" style={{ maxWidth: '40rem', margin: '0 auto' }}>
           <ScrollReveal>
             <h2 style={{ fontFamily: 'var(--font-headline)', fontSize: 'var(--text-3xl)', textAlign: 'center', marginBottom: 'var(--space-12)' }}>
-              Öffnungszeiten
+              Erreichbarkeit &amp; Termine
             </h2>
           </ScrollReveal>
           <ScrollReveal delay={0.1}>
             <div style={{ textAlign: 'center', padding: 'var(--space-8) var(--space-6)', background: 'var(--color-surface-container)', borderRadius: 'var(--radius-xl)', border: '1px solid rgba(226,190,186,0.1)' }}>
               <Icon name="schedule" />
               <p style={{ fontFamily: 'var(--font-headline)', fontSize: 'var(--text-2xl)', marginTop: 'var(--space-4)' }}>
-                {SITE.openingHours.label}
+                {SITE.openingHours.hours}
               </p>
-              <p style={{ marginTop: 'var(--space-4)', fontSize: 'var(--text-sm)', color: 'var(--color-on-surface-variant)', fontStyle: 'italic' }}>
+              <p style={{ marginTop: 'var(--space-2)', fontSize: 'var(--text-sm)', color: 'var(--color-on-surface-variant)' }}>
+                Telefonisch, per WhatsApp &amp; e-mail · Sa &amp; So geschlossen
+              </p>
+              <div style={{ marginTop: 'var(--space-8)', textAlign: 'left' }}>
+                <AppointmentNotice showCta={false} />
+              </div>
+              <p style={{ marginTop: 'var(--space-6)', fontSize: 'var(--text-sm)', color: 'var(--color-on-surface-variant)', fontStyle: 'italic' }}>
                 So können wir jedem Fahrzeug die Aufmerksamkeit schenken, die es verdient.
-              </p>
-              <p style={{ marginTop: 'var(--space-4)', fontSize: 'var(--text-sm)', color: 'var(--color-on-surface-variant)' }}>
-                Telefonisch erreichbar: {SITE.phoneHours}
               </p>
             </div>
           </ScrollReveal>
@@ -153,6 +157,9 @@ export default function KontaktPage() {
                 <span style={{ fontSize: 'var(--text-sm)' }}>Ausreichend Parkplätze vorhanden</span>
               </div>
             </div>
+          </ScrollReveal>
+          <ScrollReveal>
+            <AppointmentNotice showCta={false} />
           </ScrollReveal>
           <ScrollReveal>
             <GoogleMap />

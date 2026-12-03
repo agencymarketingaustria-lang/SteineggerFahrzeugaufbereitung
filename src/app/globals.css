@@ -54,6 +54,7 @@
   --space-32: clamp(4rem, 2rem + 8vw, 8rem);
   --section-py: clamp(4rem, 3rem + 4vw, 8rem);
   --section-px: clamp(1.25rem, 0.5rem + 3vw, 4rem);
+  --banner-h: 2.25rem; /* appointment banner above the fixed nav */
 
   /* Borders & Shadows */
   --radius-sm: 0.125rem;
@@ -203,6 +204,37 @@ h1, h2, h3, h4, h5, h6 { line-height: 1.2; font-weight: 400; }
 }
 
 /* ── Navigation ─────────────────────────────── */
+/* Fixed nav got taller by the appointment banner → shift page content down */
+main { padding-top: var(--banner-h); }
+
+/* Appointment banner (top strip inside the fixed nav) */
+.nav__banner {
+  height: var(--banner-h);
+  display: flex; align-items: center; justify-content: center;
+  gap: var(--space-4);
+  padding: 0 var(--section-px);
+  background: var(--color-primary-container);
+  color: var(--color-on-primary);
+  font-size: var(--text-xs);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-weight: 600;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.nav__banner-text--short { display: none; }
+@media (max-width: 767px) {
+  .nav__banner-text--long { display: none; }
+  .nav__banner-text--short { display: inline; }
+}
+.nav__banner-link {
+  color: var(--color-on-primary);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  opacity: 0.9;
+}
+.nav__banner-link:hover { opacity: 1; }
+
 .nav {
   position: fixed; top: 0; width: 100%; z-index: 50;
   background: var(--color-anthracite);
@@ -275,11 +307,40 @@ h1, h2, h3, h4, h5, h6 { line-height: 1.2; font-weight: 400; }
 }
 .mobile-menu__link:hover { color: var(--color-primary-fixed); }
 
+/* ── Appointment notice box ─────────────────── */
+.appointment-notice {
+  display: flex; gap: var(--space-4); align-items: flex-start;
+  padding: var(--space-6);
+  background: var(--color-primary-fixed);
+  border-left: 4px solid var(--color-primary-container);
+  border-radius: var(--radius-xl);
+  color: #410003;
+  text-align: left;
+}
+.appointment-notice__icon {
+  flex-shrink: 0;
+  display: flex; align-items: center; justify-content: center;
+  width: 2.5rem; height: 2.5rem; border-radius: 50%;
+  background: var(--color-primary-container); color: var(--color-on-primary);
+}
+.appointment-notice__title {
+  font-weight: 700; font-size: var(--text-base); line-height: 1.4;
+}
+.appointment-notice__text {
+  margin-top: var(--space-1); font-size: var(--text-sm); line-height: 1.6;
+}
+.appointment-notice__cta {
+  display: inline-block; margin-top: var(--space-3);
+  font-size: var(--text-sm); font-weight: 600;
+  color: var(--color-primary-container);
+  text-decoration: underline; text-underline-offset: 3px;
+}
+
 /* ── Hero ───────────────────────────────────── */
 .hero {
   position: relative;
-  min-height: 100vh;
-  min-height: 100svh;
+  min-height: calc(100vh - var(--banner-h));
+  min-height: calc(100svh - var(--banner-h));
   display: flex; align-items: center; justify-content: flex-start;
   padding: var(--space-32) var(--section-px) var(--section-py);
   overflow: hidden;
@@ -330,6 +391,15 @@ h1, h2, h3, h4, h5, h6 { line-height: 1.2; font-weight: 400; }
   .hero__desc { margin-left: auto; margin-right: auto; }
 }
 .hero__actions { display: flex; flex-direction: column; gap: var(--space-6); }
+.hero__appointment {
+  display: inline-flex; align-items: center; gap: var(--space-2);
+  margin-top: var(--space-6);
+  font-size: var(--text-sm); font-weight: 600;
+  color: var(--color-primary-container);
+}
+@media (max-width: 767px) {
+  .hero__appointment { text-align: left; max-width: 22rem; }
+}
 @media (min-width: 640px) { .hero__actions { flex-direction: row; } }
 @media (max-width: 767px) {
   .hero__actions { align-items: center; }
@@ -663,6 +733,11 @@ details[open] .faq__icon { transform: rotate(180deg); }
   transition: color var(--transition-base); display: block; padding: 0.25rem 0;
 }
 .footer__link:hover { color: #ffffff; }
+.footer__appointment {
+  margin-top: var(--space-2);
+  font-size: var(--text-sm); font-weight: 600;
+  color: var(--color-primary-fixed);
+}
 .footer__bottom {
   margin-top: var(--space-20); padding-top: var(--space-8);
   border-top: 1px solid rgba(255,255,255,0.1);
