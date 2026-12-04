@@ -26,7 +26,7 @@ export default function HorizontalScrollTunnel() {
           height: '100vh', 
           display: 'flex', 
           alignItems: 'center', 
-          paddingTop: 'calc(4rem + var(--banner-h))', // Push the content down to clear the navbar + appointment banner
+          paddingTop: '4rem', // Push the content down slightly to clear the navbar
           overflow: 'hidden',
           background: 'var(--color-anthracite)',
           color: 'var(--color-on-primary)'

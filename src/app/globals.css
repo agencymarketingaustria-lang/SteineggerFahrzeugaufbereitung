@@ -54,7 +54,6 @@
   --space-32: clamp(4rem, 2rem + 8vw, 8rem);
   --section-py: clamp(4rem, 3rem + 4vw, 8rem);
   --section-px: clamp(1.25rem, 0.5rem + 3vw, 4rem);
-  --banner-h: 2.25rem; /* appointment banner above the fixed nav */
 
   /* Borders & Shadows */
   --radius-sm: 0.125rem;
@@ -204,37 +203,6 @@ h1, h2, h3, h4, h5, h6 { line-height: 1.2; font-weight: 400; }
 }
 
 /* ── Navigation ─────────────────────────────── */
-/* Fixed nav got taller by the appointment banner → shift page content down */
-main { padding-top: var(--banner-h); }
-
-/* Appointment banner (top strip inside the fixed nav) */
-.nav__banner {
-  height: var(--banner-h);
-  display: flex; align-items: center; justify-content: center;
-  gap: var(--space-4);
-  padding: 0 var(--section-px);
-  background: var(--color-primary-container);
-  color: var(--color-on-primary);
-  font-size: var(--text-xs);
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  font-weight: 600;
-  white-space: nowrap;
-  overflow: hidden;
-}
-.nav__banner-text--short { display: none; }
-@media (max-width: 767px) {
-  .nav__banner-text--long { display: none; }
-  .nav__banner-text--short { display: inline; }
-}
-.nav__banner-link {
-  color: var(--color-on-primary);
-  text-decoration: underline;
-  text-underline-offset: 3px;
-  opacity: 0.9;
-}
-.nav__banner-link:hover { opacity: 1; }
-
 .nav {
   position: fixed; top: 0; width: 100%; z-index: 50;
   background: var(--color-anthracite);
@@ -339,8 +307,8 @@ main { padding-top: var(--banner-h); }
 /* ── Hero ───────────────────────────────────── */
 .hero {
   position: relative;
-  min-height: calc(100vh - var(--banner-h));
-  min-height: calc(100svh - var(--banner-h));
+  min-height: 100vh;
+  min-height: 100svh;
   display: flex; align-items: center; justify-content: flex-start;
   padding: var(--space-32) var(--section-px) var(--section-py);
   overflow: hidden;

@@ -38,15 +38,6 @@ export default function Navbar() {
   return (
     <>
       <nav className={`nav${scrolled ? ' scrolled' : ''}`}>
-        <div className="nav__banner" role="note">
-          <span className="nav__banner-text nav__banner-text--long">
-            Termine ausschließlich nach Vereinbarung – bitte nicht unangekündigt vorbeikommen.
-          </span>
-          <span className="nav__banner-text nav__banner-text--short">
-            Nur nach Terminvereinbarung
-          </span>
-          <Link href="/kontakt" className="nav__banner-link">Termin anfragen →</Link>
-        </div>
         <div className="nav__inner">
           <Link href="/">
             <Image
