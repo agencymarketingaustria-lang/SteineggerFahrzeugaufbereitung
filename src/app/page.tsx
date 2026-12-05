@@ -69,7 +69,7 @@ export default function Home() {
           <ScrollReveal delay={0.4}>
             <p className="hero__appointment">
               <Icon name="calendar_today" />
-              {SITE.appointment.short}: bitte nicht unangekündigt vorbeikommen.
+              {SITE.appointment.short}
             </p>
           </ScrollReveal>
         </div>

@@ -365,9 +365,6 @@ h1, h2, h3, h4, h5, h6 { line-height: 1.2; font-weight: 400; }
   font-size: var(--text-sm); font-weight: 600;
   color: var(--color-primary-container);
 }
-@media (max-width: 767px) {
-  .hero__appointment { text-align: left; max-width: 22rem; }
-}
 @media (min-width: 640px) { .hero__actions { flex-direction: row; } }
 @media (max-width: 767px) {
   .hero__actions { align-items: center; }

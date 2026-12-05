@@ -18,7 +18,7 @@ export const SITE = {
   },
   appointment: {
     short: 'Termine ausschließlich nach Vereinbarung',
-    walkIn: 'Bitte nicht unangekündigt vorbeikommen — vereinbare vorab kurz einen Termin per Telefon, WhatsApp oder e-mail.',
+    walkIn: 'Vereinbare vorab kurz einen Termin per Telefon, WhatsApp oder e-mail.',
   },
   geo: { lat: 48.051087, lng: 11.942217 },
 } as const;
