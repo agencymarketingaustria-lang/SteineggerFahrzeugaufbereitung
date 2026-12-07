@@ -415,3 +415,36 @@ export const LEGAL = {
   registryNumber: '[HANDELSREGISTERNUMMER]', // ⚠️ Platzhalter — falls vorhanden
 } as const;
 
+
+/* ── Gutscheine ─────────────────────────────── */
+export const GIFT_VOUCHER = {
+  delivery: 'Als PDF per Mail',
+  deliveryLong: 'Du bekommst den Gutschein als PDF per Mail – zum Ausdrucken oder direkt Weiterleiten.',
+  priceNote: 'Die Preise gelten für Kleinwagen. Bei größeren Fahrzeugen stimmen wir den Gutschein kurz mit dir ab.',
+} as const;
+
+/** WhatsApp link with a prefilled voucher request (optionally for a specific package). */
+export function voucherWhatsAppUrl(packageName?: string): string {
+  const text = packageName
+    ? `Hallo! Ich möchte gerne einen Gutschein für das Paket „${packageName}" verschenken.`
+    : 'Hallo! Ich möchte gerne einen Gutschein verschenken.';
+  return `https://wa.me/${SITE.whatsapp}?text=${encodeURIComponent(text)}`;
+}
+
+/** mailto link with a prefilled voucher request. */
+export function voucherMailUrl(packageName?: string): string {
+  const subject = packageName ? `Gutschein-Anfrage: ${packageName}` : 'Gutschein-Anfrage';
+  return `mailto:${SITE.email}?subject=${encodeURIComponent(subject)}`;
+}
+
+/**
+ * Christmas campaign window (every year, Europe/Berlin): 20 Nov – 26 Dec.
+ * The homepage revalidates hourly, so the hero switches back automatically.
+ */
+export function isChristmasSeason(now: Date = new Date()): boolean {
+  const parts = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Berlin', month: '2-digit', day: '2-digit' })
+    .formatToParts(now);
+  const month = Number(parts.find((p) => p.type === 'month')?.value);
+  const day = Number(parts.find((p) => p.type === 'day')?.value);
+  return (month === 11 && day >= 20) || (month === 12 && day <= 26);
+}

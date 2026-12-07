@@ -56,6 +56,7 @@ export default function Footer() {
             <Link href="/leistungen" className="footer__link">Leistungen</Link>
             <Link href="/ablauf" className="footer__link">Ablauf</Link>
             <Link href="/galerie" className="footer__link">Galerie</Link>
+            <Link href="/gutscheine" className="footer__link">Gutscheine</Link>
             <Link href="/kontakt" className="footer__link">Kontakt</Link>
           </div>
         </div>

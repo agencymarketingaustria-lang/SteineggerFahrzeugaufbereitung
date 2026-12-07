@@ -84,6 +84,7 @@ export default function LeistungenPage() {
                     <div className="service-card__size-label">KLEIN / KOMBI / SUV</div>
                     <div className="service-card__prices" style={{ fontFamily: 'var(--font-headline)' }}>ab {pkg.prices.klein} / {pkg.prices.kombi} / {pkg.prices.suv}</div>
                   </div>
+                  <Link href="/gutscheine" className="gift-link"><Icon name="redeem" /> Als Gutschein verschenken</Link>
                 </div>
               </ScrollReveal>
             ))}
@@ -116,6 +117,7 @@ export default function LeistungenPage() {
                     <div className="service-card__size-label">KLEIN / KOMBI / SUV</div>
                     <div className="service-card__prices" style={{ fontFamily: 'var(--font-headline)' }}>ab {pkg.prices.klein} / {pkg.prices.kombi} / {pkg.prices.suv}</div>
                   </div>
+                  <Link href="/gutscheine" className="gift-link"><Icon name="redeem" /> Als Gutschein verschenken</Link>
                 </div>
               </ScrollReveal>
             ))}
@@ -184,6 +186,7 @@ export default function LeistungenPage() {
                 <h3 className="bundle-card__title" style={{ fontFamily: 'var(--font-headline)' }}>{bundles[0].name}</h3>
                 <p className="bundle-card__desc">{bundles[0].description}</p>
                 <div className="bundle-card__price" style={{ color: 'var(--color-primary)' }}>{bundles[0].price}</div>
+                <Link href="/gutscheine" className="gift-link"><Icon name="redeem" /> Als Gutschein verschenken</Link>
               </div>
             </ScrollReveal>
             {/* Bestseller */}
@@ -194,6 +197,7 @@ export default function LeistungenPage() {
                   <h3 style={{ fontFamily: 'var(--font-headline)', fontSize: 'var(--text-4xl)', marginBottom: 'var(--space-4)' }}>{bundles[1].name}</h3>
                   <p style={{ opacity: 0.8, maxWidth: '32rem', marginBottom: 'var(--space-8)', lineHeight: 1.7 }}>{bundles[1].description}</p>
                   <div style={{ fontSize: 'var(--text-4xl)', fontFamily: 'var(--font-headline)', fontStyle: 'italic' }}>{bundles[1].price}</div>
+                  <Link href="/gutscheine" className="gift-link gift-link--light"><Icon name="redeem" /> Als Gutschein verschenken</Link>
                 </div>
               </div>
             </ScrollReveal>
@@ -204,6 +208,7 @@ export default function LeistungenPage() {
                   <h3 className="bundle-card__title" style={{ fontFamily: 'var(--font-headline)' }}>{b.name}</h3>
                   <p className="bundle-card__desc">{b.description}</p>
                   <div className="bundle-card__price">{b.price}</div>
+                  <Link href="/gutscheine" className="gift-link"><Icon name="redeem" /> Als Gutschein verschenken</Link>
                 </div>
               </ScrollReveal>
             ))}

@@ -5,10 +5,16 @@ import AnimatedCounter from '@/components/ui/AnimatedCounter';
 import GoogleMap from '@/components/GoogleMap';
 import Icon from '@/components/ui/Icon';
 import AppointmentNotice from '@/components/ui/AppointmentNotice';
-import { trustMetrics, interiorPackages, exteriorPackages, bundles, testimonials, faqs, processSteps, SITE } from '@/lib/data';
+import HeroSnow from '@/components/ui/HeroSnow';
+import { trustMetrics, interiorPackages, exteriorPackages, bundles, testimonials, faqs, processSteps, SITE, isChristmasSeason } from '@/lib/data';
 import { generateLocalBusinessSchema, generateReviewSchema, generateFAQSchema, generatePersonSchema, generateWebSiteSchema, generateBreadcrumbSchema } from '@/lib/structured-data';
 
+// Re-render hourly so the seasonal hero switches on/off by date without a redeploy
+export const revalidate = 3600;
+
 export default function Home() {
+  const christmas = isChristmasSeason();
+
   // Consolidate all schemas into a single @graph
   const schemas = [
     generateLocalBusinessSchema(),
@@ -45,6 +51,7 @@ export default function Home() {
           </video>
           <Image src="/images/Hero-Sektion.webp" alt="Professionelle Fahrzeugaufbereitung von Steinegger in Nettelkofen bei Grafing" fill className="hero__img hero__img--fallback" priority sizes="100vw" />
           <div className="hero__overlay" />
+          {christmas && <HeroSnow />}
         </div>
         <div className="hero__content">
           <ScrollReveal>
@@ -63,7 +70,11 @@ export default function Home() {
           <ScrollReveal delay={0.3}>
             <div className="hero__actions">
               <Link href="/kontakt" className="btn btn--primary">Termin anfragen</Link>
-              <Link href="/ueber-uns" className="btn btn--secondary">Unsere Expertise</Link>
+              {christmas ? (
+                <Link href="/gutscheine" className="btn btn--gift"><Icon name="redeem" /> Gutschein verschenken</Link>
+              ) : (
+                <Link href="/ueber-uns" className="btn btn--secondary">Unsere Expertise</Link>
+              )}
             </div>
           </ScrollReveal>
           <ScrollReveal delay={0.4}>
@@ -238,6 +249,7 @@ export default function Home() {
                 </ul>
                 <div className="bundle-glass__cta">
                   <Link href="/kontakt" className="btn btn--outline btn--full" style={{ borderColor: 'rgba(255,255,255,0.2)', color: 'rgba(255,255,255,0.8)' }}>Anfragen</Link>
+                  <Link href="/gutscheine" className="gift-link gift-link--light"><Icon name="redeem" /> Als Gutschein verschenken</Link>
                 </div>
               </div>
             </ScrollReveal>
@@ -258,6 +270,7 @@ export default function Home() {
                 </ul>
                 <div className="bundle-glass__cta">
                   <Link href="/kontakt" className="btn btn--primary btn--full">Jetzt buchen</Link>
+                  <Link href="/gutscheine" className="gift-link"><Icon name="redeem" /> Als Gutschein verschenken</Link>
                 </div>
               </div>
             </ScrollReveal>
@@ -277,6 +290,7 @@ export default function Home() {
                 </ul>
                 <div className="bundle-glass__cta">
                   <Link href="/kontakt" className="btn btn--outline btn--full" style={{ borderColor: 'rgba(255,255,255,0.2)', color: 'rgba(255,255,255,0.8)' }}>Anfragen</Link>
+                  <Link href="/gutscheine" className="gift-link gift-link--light"><Icon name="redeem" /> Als Gutschein verschenken</Link>
                 </div>
               </div>
             </ScrollReveal>
