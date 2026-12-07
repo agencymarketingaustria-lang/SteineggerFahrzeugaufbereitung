@@ -44,7 +44,7 @@ export default function Footer() {
               Erreichbar: {SITE.openingHours.hours}
             </li>
             <li className="footer__appointment">
-              {SITE.appointment.short}. Bitte nicht unangekündigt vorbeikommen.
+              {SITE.appointment.short}
             </li>
           </ul>
         </div>
