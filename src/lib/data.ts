@@ -418,8 +418,8 @@ export const LEGAL = {
 
 /* ── Gutscheine ─────────────────────────────── */
 export const GIFT_VOUCHER = {
-  delivery: 'Als PDF per Mail',
-  deliveryLong: 'Du bekommst den Gutschein als PDF per Mail – zum Ausdrucken oder direkt Weiterleiten.',
+  delivery: 'Als PDF per Mail oder WhatsApp',
+  deliveryLong: 'Du bekommst den Gutschein als PDF per Mail oder WhatsApp – zum Ausdrucken oder direkt Weiterleiten.',
   priceNote: 'Die Preise gelten für Kleinwagen. Bei größeren Fahrzeugen stimmen wir den Gutschein kurz mit dir ab.',
 } as const;
 

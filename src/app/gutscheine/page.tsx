@@ -44,7 +44,7 @@ export default function GutscheinePage() {
       <PageHeader
         label="Gutscheine"
         title="Verschenk ein Auto wie neu."
-        description="Unsere Pflegepakete gibt es auch als Gutschein – das perfekte Geschenk für alle, die ihr Auto lieben. Bequem als PDF per Mail."
+        description="Unsere Pflegepakete gibt es auch als Gutschein – das perfekte Geschenk für alle, die ihr Auto lieben. Bequem als PDF per Mail oder WhatsApp."
       />
 
       {/* ═══ SO FUNKTIONIERT'S ═══ */}
